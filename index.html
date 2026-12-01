@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="GitHub Explorer - Discover GitHub developers and explore their repositories.">
+
+    <title>GitHub Explorer | Discover Developers</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">
+            <span>⌘</span> GitHub Explorer
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <!-- Main Section -->
+    <main id="home">
+
+        <section class="hero">
+            <p class="tagline">DEVELOPER DISCOVERY PLATFORM</p>
+
+            <h1>
+                Discover Amazing
+                <span>GitHub Developers</span>
+            </h1>
+
+            <p class="hero-description">
+                Search GitHub users, explore their profiles
+                and discover interesting repositories.
+            </p>
+
+            <!-- Search Box -->
+            <form id="searchForm" class="search-box">
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="text"
+                    id="usernameInput"
+                    placeholder="Enter GitHub username..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" id="searchBtn">
+                    Search
+                </button>
+            </form>
+
+            <p class="search-hint">
+                Try searching for: octocat
+            </p>
+        </section>
+
+        <!-- Results Section -->
+        <section class="results-section" id="results">
+
+            <div id="message">
+                <h2>Ready to explore?</h2>
+                <p>Search a GitHub username to see developer details.</p>
+            </div>
+
+            <div id="profileContainer"></div>
+
+            <div id="repositoriesContainer"></div>
+
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <h2>About GitHub Explorer</h2>
+
+            <p>
+                A developer discovery platform built using
+                HTML, CSS, JavaScript and GitHub API.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Built with ❤️ using HTML, CSS & JavaScript</p>
+        <p>GitHub Explorer | Learning Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
